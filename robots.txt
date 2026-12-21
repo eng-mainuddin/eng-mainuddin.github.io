@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: [https://eng-mainuddin.github.io/sitemap.xml]
+Sitemap: https://eng-mainuddin.github.io/sitemap.xml
